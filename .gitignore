@@ -1,0 +1,9 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+models/
+*.log
+__pycache__/
+.ipynb_checkpoints/
+*.gguf
+
+# Track hardware experiment logs.
+!results/hardware_comparison/**/*.log

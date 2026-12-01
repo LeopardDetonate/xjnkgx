@@ -1,0 +1,4 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+Looking in indexes: https://pypi.jetson-ai-lab.io/jp6/cu126/+simple/
+ERROR: Could not find a version that satisfies the requirement onnxruntime-genai-cuda (from versions: none)
+ERROR: No matching distribution found for onnxruntime-genai-cuda

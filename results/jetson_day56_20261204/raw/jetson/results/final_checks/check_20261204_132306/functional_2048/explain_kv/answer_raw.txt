@@ -1,0 +1,2 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+KV Cache通过快速存储和检索模型参数，加速了自回归生成过程中的计算效率。
